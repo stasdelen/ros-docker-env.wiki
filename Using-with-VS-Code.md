@@ -25,6 +25,6 @@ Make sure you have [Dev Containers extension](https://marketplace.visualstudio.c
 
 ### 🛠️ Workarounds
 
-- ✅ Use **[VS Code 1.98](https://code.visualstudio.com/updates/v1_99) or earlier** for Dev Container compatibility with ROS Melodic.
+- ✅ Use **[VS Code 1.98](https://code.visualstudio.com/updates/v1_98) or earlier** for Dev Container compatibility with ROS Melodic.
 - ✅ Upgrade the code base to a newer ROS version (e.g., Noetic, even ROS2).
 - ✅ Use [Neovim](https://github.com/neovim/neovim).
